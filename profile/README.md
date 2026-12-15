@@ -19,7 +19,7 @@ We are the Institute for Decision Systems & Number Theory, working from New Jers
 
 | Result | What it shows | Compared with |
 | :-- | :-- | :-- |
-| **40 of 40** | Published files where our ELZ4 engine produced the smallest output | Brotli, Zstandard, LZMA and ZIP at maximum settings |
+| **40 of 40** | Published files where our ELZ4 engine produced the smallest output | Brotli, Zstandard, LZMA and ZIP, each tuned to its strongest settings |
 | **45.6%** | Smaller Excel file | Brotli at maximum settings |
 | **43.6%** | Smaller Word file | Zstandard at maximum settings |
 | **200 of 200** | Round trips restored byte for byte, medical images pixel for pixel | The original files |
@@ -44,7 +44,7 @@ We are the Institute for Decision Systems & Number Theory, working from New Jers
 
 | Result | What it shows | Compared with |
 | :-- | :-- | :-- |
-| **6 of 6** | Routing instances with our plan closer to the published record, in at most 5 seconds where the solver had 15 | An open-source routing solver |
+| **4 of 4** | Published routing instances where our plan, recorded at no more than 5 seconds, was closer to the best known solution | An open-source routing solver given 300 seconds, 60 times as long |
 
 Evidence: [compression and medical imaging](https://www.elara-cortex.com/compression/) · [DIGO research report](https://www.elara-cortex.com/research/digo/) · [routing](https://www.elara-cortex.com/proof/routing/)
 
