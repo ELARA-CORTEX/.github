@@ -20,8 +20,8 @@ We are the Institute for Decision Systems & Number Theory, working from New Jers
 | Result | What it shows | Compared with |
 | :-- | :-- | :-- |
 | **40 of 40** | Published files where our ELZ4 engine produced the smallest output | Brotli, Zstandard, LZMA and ZIP at maximum settings |
-| **45.6%** | Smaller Excel file | Google's Brotli at maximum settings |
-| **43.6%** | Smaller Word file | Meta's Zstandard at maximum settings |
+| **45.6%** | Smaller Excel file | Brotli at maximum settings |
+| **43.6%** | Smaller Word file | Zstandard at maximum settings |
 | **200 of 200** | Round trips restored byte for byte, medical images pixel for pixel | The original files |
 
 **Medical imaging**
@@ -33,34 +33,32 @@ We are the Institute for Decision Systems & Number Theory, working from New Jers
 | **71.2%** | Smaller in total across 48 clinical MRI files from The Cancer Imaging Archive, each restored byte for byte | The uncompressed originals |
 | **up to 39.5%** | Smaller MRI preview PNG, every pixel preserved | Brotli, Zstandard, LZMA and ZIP, which save at most 0.2% |
 
-**Private AI on CPUs**
+**AI on CPUs**
 
 | Result | What it shows | Compared with |
 | :-- | :-- | :-- |
-| **0.58 ms** | To classify one chest image, nearly 23 times as fast on the same CPU | Google AutoML Vision (2021) at 13.23 ms |
-| **1.38 s** | To fit a language graph of 108,393 context nodes from 3,200 responses on a CPU | None run |
+| **0.58 ms** | To classify one chest image, nearly 23 times as fast on the same CPU | A hosted image-classification service (2021) at 13.23 ms |
 | **48.5 s** | To fit an image generator, 61% less time | A matched neural generator at 125.2 s |
-| **72 of 72** | Planted facts returned word for word by ElaraHive across 2,000,692 tokens | None run |
 
 **Routing**
 
 | Result | What it shows | Compared with |
 | :-- | :-- | :-- |
-| **6 of 6** | Routing instances with our plan closer to the published record, in at most 5 seconds where OR-Tools had 15 | Google OR-Tools |
+| **6 of 6** | Routing instances with our plan closer to the published record, in at most 5 seconds where OR-Tools had 15 | An open-source routing solver |
 
-Evidence: [compression and medical imaging](https://www.elara-cortex.com/compression/) · [DIGO research report](https://www.elara-cortex.com/research/digo/) · [recall](https://www.elara-cortex.com/proof/elarahive/2m-context/) · [routing](https://www.elara-cortex.com/proof/routing/)
+Evidence: [compression and medical imaging](https://www.elara-cortex.com/compression/) · [DIGO research report](https://www.elara-cortex.com/research/digo/) · [routing](https://www.elara-cortex.com/proof/routing/)
 
 ## Compression that works on compressed data
 
 Our compression works on files that are already compressed. Office files, PDFs, JPEGs and Python packages are restored byte for byte, and medical images pixel for pixel.
 
-Elara Medical works on the pixels themselves. On brain MRI from GE, Siemens and Philips scanners, it stored every clinical file smaller than the codecs hospitals use.
+Elara Medical works on the pixels themselves. On brain MRI from three scanner manufacturers, it stored every clinical file smaller than the codecs hospitals use.
 
 [Bring your own file and see the difference.](https://www.elara-cortex.com/compression/)
 
-## DIGO: private AI inference on CPUs
+## DIGO: AI inference on CPUs
 
-Who holds an organisation's AI data, and who can reach it, should be the organisation's own decision. DIGO is the class of AI models we are developing to support that decision. A DIGO model runs the whole inference process on CPU servers the organisation already owns, so its data does not have to leave them.
+DIGO is the class of AI models we are developing to run the whole inference process on CPU servers.
 
 [Read the DIGO research report.](https://www.elara-cortex.com/research/digo/)
 
