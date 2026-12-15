@@ -44,7 +44,7 @@ We are the Institute for Decision Systems & Number Theory, working from New Jers
 
 | Result | What it shows | Compared with |
 | :-- | :-- | :-- |
-| **6 of 6** | Routing instances with our plan closer to the published record, in at most 5 seconds where OR-Tools had 15 | An open-source routing solver |
+| **6 of 6** | Routing instances with our plan closer to the published record, in at most 5 seconds where the solver had 15 | An open-source routing solver |
 
 Evidence: [compression and medical imaging](https://www.elara-cortex.com/compression/) · [DIGO research report](https://www.elara-cortex.com/research/digo/) · [routing](https://www.elara-cortex.com/proof/routing/)
 
